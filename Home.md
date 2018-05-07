@@ -1,6 +1,6 @@
 ## Welcome to the LaTablaMods wiki!
 
-First of all here is a quick guide to set up everything here.
+First of all [here is quick installation guide](https://github.com/AzCasio/LaTablaMods/wiki/Installation-guide).
 
 Currently two proofs of concept can be found on this repo.
 
